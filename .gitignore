@@ -1,0 +1,9 @@
+# Competition data and outputs, not redistributed
+input/
+output/
+catboost_info/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
+*.db
